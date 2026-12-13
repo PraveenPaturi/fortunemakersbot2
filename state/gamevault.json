@@ -1,0 +1,47 @@
+{
+  "cookies": [
+    {
+      "name": "aliyungf_tc",
+      "value": "e17df31b63e28b3ec689c09701a809dfb3a2c23cad6fafd35895c24588b52468",
+      "domain": "agent.gamevault999.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PHPSESSID",
+      "value": "e00c135e91ce63b890068d8e62a4f387",
+      "domain": "agent.gamevault999.com",
+      "path": "/",
+      "expires": 1795888139.936003,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://agent.gamevault999.com",
+      "localStorage": [
+        {
+          "name": "i18n",
+          "value": "en"
+        },
+        {
+          "name": "timezone",
+          "value": "cst"
+        },
+        {
+          "name": "token",
+          "value": "0421a1f4ec2c1018a5efd0006dded97deyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhcGkyLmdhbWV2YXVsdDk5OS5jb20iLCJhdWQiOiJhcGkyLmdhbWV2YXVsdDk5OS5jb20iLCJpYXQiOjE3OTU4NzczNjMsIm5iZiI6MTc5NTg3NzM2MywiZXhwIjoxNzk1ODk4OTYzLCJqdGkiOnsiYWdlbnRfaWQiOiIxNzgwMDciLCJ0eXBlIjoiYWdlbnQiLCJyb2xlX2xldmVsIjoiNiIsImFnZW50X25hbWUiOiJndl9oYXJpc3QiLCJsb2dpbl90b2tlbiI6ImI1Y2ZiMWU5ZWNkOGI2NDE3YzYwMmFlN2IzMmQ1NTAxIiwic2Vzc2lvbl90b2tlbiI6IjA0MjFhMWY0ZWMyYzEwMThhNWVmZDAwMDZkZGVkOTdkIn19.P8_q9xYYODLa_yaeow2QI3V2VtW_yYXUPsmlUUlpyr0"
+        },
+        {
+          "name": "user",
+          "value": "{\"agent_id\":178007,\"agent_name\":\"harist\",\"ga_auth_enabled\":0,\"is_test\":0,\"last_login_ip\":\"49.37.145.74\",\"last_login_time\":\"2026-11-28 08:49:23\",\"last_logon_ip\":\"49.37.145.74\",\"last_logon_time\":\"2026-11-28 08:49:23\",\"login_name\":\"cadilac\",\"login_times\":557,\"ragent_id\":154304,\"recharge_permission\":1,\"redeem_permission\":1,\"role_level\":6,\"retcode\":0,\"session_token\":\"0421a1f4ec2c1018a5efd0006dded97d\",\"isFirstGoogleBind\":1,\"expires_time\":\"2026-11-28 14:49:23\",\"token\":\"0421a1f4ec2c1018a5efd0006dded97deyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhcGkyLmdhbWV2YXVsdDk5OS5jb20iLCJhdWQiOiJhcGkyLmdhbWV2YXVsdDk5OS5jb20iLCJpYXQiOjE3OTU4NzczNjMsIm5iZiI6MTc5NTg3NzM2MywiZXhwIjoxNzk1ODk4OTYzLCJqdGkiOnsiYWdlbnRfaWQiOiIxNzgwMDciLCJ0eXBlIjoiYWdlbnQiLCJyb2xlX2xldmVsIjoiNiIsImFnZW50X25hbWUiOiJndl9oYXJpc3QiLCJsb2dpbl90b2tlbiI6ImI1Y2ZiMWU5ZWNkOGI2NDE3YzYwMmFlN2IzMmQ1NTAxIiwic2Vzc2lvbl90b2tlbiI6IjA0MjFhMWY0ZWMyYzEwMThhNWVmZDAwMDZkZGVkOTdkIn19.P8_q9xYYODLa_yaeow2QI3V2VtW_yYXUPsmlUUlpyr0\",\"role\":\"STORE\"}"
+        }
+      ]
+    }
+  ]
+}

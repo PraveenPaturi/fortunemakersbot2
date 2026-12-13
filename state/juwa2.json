@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "aliyungf_tc",
+      "value": "247217617d6052053235795564d3bebc68f2e400f0849942c1b9289c5ca822e9",
+      "domain": "agent.juwa2.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PHPSESSID",
+      "value": "c13fa2c5c76141df829b375377f7b974",
+      "domain": "agent.juwa2.com",
+      "path": "/",
+      "expires": 1796577393.694308,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

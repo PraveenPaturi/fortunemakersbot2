@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "aliyungf_tc",
+      "value": "5bb947319bf3602a04d4bd6866017153f6d50f5108b1cb6f4347fc0f2a623518",
+      "domain": "ht.juwa777.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "acw_tc",
+      "value": "0a0b047717965660777378104e007b725ff8e6d68d4b5c256ed885b5b86564",
+      "domain": "ht.juwa777.com",
+      "path": "/",
+      "expires": 1796567877.549134,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PHPSESSID",
+      "value": "f767224e0c0b0f55b75ed89b49e525d5",
+      "domain": "ht.juwa777.com",
+      "path": "/",
+      "expires": 1796577195.948362,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

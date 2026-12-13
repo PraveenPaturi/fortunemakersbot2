@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "xa3wz4ocbqm3dv0sthjmedxp",
+      "domain": "milkywayapp.xyz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
